@@ -16,11 +16,7 @@
     "evidence": "Historical account",
     "source": "The Open University — The Destruction of the Library of Alexandria",
     "url": "https://www.open.edu/openlearn/history-the-arts/library-alexandria/content-section-3",
-    "related": [
-      "voynich-manuscript",
-      "printing-press",
-      "defenestration-prague"
-    ]
+    "related": ["voynich-manuscript", "printing-press", "defenestration-prague"]
   },
   {
     "id": "ghost-army",
@@ -37,11 +33,7 @@
     "evidence": "Historical account",
     "source": "U.S. Army — Ghost Army deception tactics",
     "url": "https://www.army.mil/article/247350",
-    "related": [
-      "defenestration-prague",
-      "cod-wars",
-      "great-emu-war"
-    ]
+    "related": ["defenestration-prague", "cod-wars", "great-emu-war"]
   },
   {
     "id": "1904-olympic-marathon",
@@ -58,11 +50,7 @@
     "evidence": "Historical account",
     "source": "International Olympic Committee — The strange case of the St Louis 1904 marathon",
     "url": "https://www.olympics.com/ioc/news/the-strange-case-of-the-st-louis-1904-marathon",
-    "related": [
-      "great-emu-war",
-      "ghost-army",
-      "year-without-summer"
-    ]
+    "related": ["great-emu-war", "ghost-army", "year-without-summer"]
   },
   {
     "id": "taiping-rebellion",
@@ -79,11 +67,7 @@
     "evidence": "Historical account",
     "source": "Cambridge History of China — The Taiping Rebellion",
     "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/taiping-rebellion/A82EE4530C6B6D93A8C4CC2E244F0A4B",
-    "related": [
-      "affair-of-poisons",
-      "defenestration-prague",
-      "cod-wars"
-    ]
+    "related": ["affair-of-poisons", "defenestration-prague", "cod-wars"]
   },
   {
     "id": "year-without-summer",
@@ -100,11 +84,7 @@
     "evidence": "Established",
     "source": "Schurer et al. (2019) — Disentangling the causes of the 1816 European year without a summer",
     "url": "https://doi.org/10.1088/1748-9326/ab3a10",
-    "related": [
-      "great-molasses-flood",
-      "1904-olympic-marathon",
-      "dancing-plague-1518"
-    ]
+    "related": ["great-molasses-flood", "1904-olympic-marathon", "dancing-plague-1518"]
   },
   {
     "id": "great-molasses-flood",
@@ -121,11 +101,7 @@
     "evidence": "Historical account",
     "source": "City of Boston — 100 years ago today: Molasses crashes through Boston's North End",
     "url": "https://www.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end",
-    "related": [
-      "radium-girls",
-      "year-without-summer",
-      "great-emu-war"
-    ]
+    "related": ["radium-girls", "year-without-summer", "great-emu-war"]
   },
   {
     "id": "medieval-dancing-mania",
@@ -142,11 +118,7 @@
     "evidence": "Debated",
     "source": "Rohmann (2009) — The Invention of Dancing Mania",
     "url": "https://doi.org/10.1177/097194580901200102",
-    "related": [
-      "dancing-plague-1518",
-      "library-alexandria",
-      "affair-of-poisons"
-    ]
+    "related": ["dancing-plague-1518", "library-alexandria", "affair-of-poisons"]
   },
   {
     "id": "cod-wars",
@@ -163,11 +135,7 @@
     "evidence": "Historical account",
     "source": "NATO — Iceland and NATO: Did you say “Cod War”?",
     "url": "https://nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/iceland-and-nato",
-    "related": [
-      "taiping-rebellion",
-      "ghost-army",
-      "great-emu-war"
-    ]
+    "related": ["taiping-rebellion", "ghost-army", "great-emu-war"]
   },
   {
     "id": "siege-of-masada",
@@ -184,11 +152,7 @@
     "evidence": "Debated",
     "source": "Jodi Magness — A Reconsideration of Josephus’ Testimony about Masada",
     "url": "https://brill.com/previewpdf/display/book/edcoll/9789004216693/B9789004216693_014.xml",
-    "related": [
-      "defenestration-prague",
-      "taiping-rebellion",
-      "library-alexandria"
-    ]
+    "related": ["defenestration-prague", "taiping-rebellion", "library-alexandria"]
   },
   {
     "id": "affair-of-poisons",
@@ -205,11 +169,7 @@
     "evidence": "Historical account",
     "source": "French Ministry of Justice — L'affaire des poisons",
     "url": "https://www.justice.gouv.fr/actualites/actualite/laffaire-poisons",
-    "related": [
-      "library-alexandria",
-      "medieval-dancing-mania",
-      "taiping-rebellion"
-    ]
+    "related": ["library-alexandria", "medieval-dancing-mania", "taiping-rebellion"]
   }
 ];
   const existingIds = new Set(window.NERD_TOPICS.map(t => t.id));
