@@ -128,14 +128,7 @@
   }
   $("shuffleButton").addEventListener("click",shuffle);
   $("nextButton").addEventListener("click",shuffle);
-  $("rabbitButton").addEventListener("click",()=>{
-    const relatedIds=current?.related||[];
-    const candidates=relatedIds.map(id=>topics.find(t=>t.id===id)).filter(Boolean);
-    if(candidates.length){const next=candidates[Math.floor(Math.random()*candidates.length)];history.push(current.id);render(next);showToast("Down the rabbit hole you go")}
-    else shuffle();
-    $("discover").scrollIntoView({behavior:"smooth",block:"start"});
-  });
-  $("browseButton").addEventListener("click",()=>{
+    $("browseButton").addEventListener("click",()=>{
     const picker=$("topicPicker");
     const opening=picker.hidden;
     picker.hidden=!opening;
