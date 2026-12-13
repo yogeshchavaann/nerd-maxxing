@@ -16,11 +16,7 @@
     "evidence": "Established",
     "source": "Stanford Encyclopedia of Philosophy — Prisoner's Dilemma",
     "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
-    "related": [
-      "tragedy-of-commons",
-      "veil-of-ignorance",
-      "paradox-of-tolerance"
-    ]
+    "related": ["tragedy-of-commons", "veil-of-ignorance", "paradox-of-tolerance"]
   }
 ];
   const additions = [
@@ -39,11 +35,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — Well-Being",
     "url": "https://plato.stanford.edu/entries/well-being/",
-    "related": [
-      "absurdism",
-      "veil-of-ignorance",
-      "problem-of-evil"
-    ]
+    "related": ["absurdism", "veil-of-ignorance", "problem-of-evil"]
   },
   {
     "id": "veil-of-ignorance",
@@ -60,11 +52,7 @@
     "evidence": "Established",
     "source": "Stanford Encyclopedia of Philosophy — John Rawls",
     "url": "https://plato.stanford.edu/entries/rawls/",
-    "related": [
-      "prisoners-dilemma",
-      "paradox-of-tolerance",
-      "ring-of-gyges"
-    ]
+    "related": ["prisoners-dilemma", "paradox-of-tolerance", "ring-of-gyges"]
   },
   {
     "id": "chinese-room",
@@ -81,11 +69,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — The Chinese Room Argument",
     "url": "https://plato.stanford.edu/entries/chinese-room/",
-    "related": [
-      "free-will",
-      "experience-machine",
-      "ship-of-theseus"
-    ]
+    "related": ["experience-machine", "ship-of-theseus"]
   },
   {
     "id": "problem-of-free-will",
@@ -102,11 +86,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — Free Will",
     "url": "https://plato.stanford.edu/entries/freewill/",
-    "related": [
-      "chinese-room",
-      "eternal-recurrence",
-      "problem-of-evil"
-    ]
+    "related": ["chinese-room", "eternal-recurrence", "problem-of-evil"]
   },
   {
     "id": "sorites-paradox",
@@ -123,11 +103,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — The Sorites Paradox",
     "url": "https://plato.stanford.edu/entries/sorites-paradox/",
-    "related": [
-      "paradox-of-the-heap",
-      "ship-of-theseus",
-      "euthyphro-dilemma"
-    ]
+    "related": ["paradox-of-the-heap", "ship-of-theseus", "euthyphro-dilemma"]
   },
   {
     "id": "paradox-of-the-heap",
@@ -144,11 +120,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — Vagueness",
     "url": "https://plato.stanford.edu/entries/vagueness/",
-    "related": [
-      "sorites-paradox",
-      "ship-of-theseus",
-      "trolley-problem"
-    ]
+    "related": ["sorites-paradox", "ship-of-theseus", "trolley-problem"]
   },
   {
     "id": "ring-of-gyges",
@@ -165,11 +137,7 @@
     "evidence": "Established",
     "source": "Plato, Republic, Book II — Perseus Digital Library",
     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Rep.+2.359",
-    "related": [
-      "veil-of-ignorance",
-      "euthyphro-dilemma",
-      "paradox-of-tolerance"
-    ]
+    "related": ["veil-of-ignorance", "euthyphro-dilemma", "paradox-of-tolerance"]
   },
   {
     "id": "euthyphro-dilemma",
@@ -186,11 +154,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — Divine Command Theory",
     "url": "https://plato.stanford.edu/entries/divine-command/",
-    "related": [
-      "ring-of-gyges",
-      "problem-of-evil",
-      "sorites-paradox"
-    ]
+    "related": ["ring-of-gyges", "problem-of-evil", "sorites-paradox"]
   },
   {
     "id": "paradox-of-tolerance",
@@ -207,11 +171,7 @@
     "evidence": "Debated",
     "source": "Karl Popper — The Open Society and Its Enemies, Vol. 1",
     "url": "https://archive.org/details/opensocietyitsenemiesvol1",
-    "related": [
-      "veil-of-ignorance",
-      "prisoners-dilemma",
-      "ring-of-gyges"
-    ]
+    "related": ["veil-of-ignorance", "prisoners-dilemma", "ring-of-gyges"]
   }
 ];
   for (const replacement of replacements) {
