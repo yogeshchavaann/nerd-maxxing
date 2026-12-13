@@ -17,7 +17,7 @@
       conversation:"In an emergency, give one specific person a clear task instead of appealing vaguely to the whole crowd.",
       tags:["Social psychology","Helping behaviour","ESTABLISHED"],
       evidence:"Established", source:"Fischer et al. (2011) — Psychological Bulletin", url:"https://doi.org/10.1037/a0023304",
-      related:["diffusion-of-responsibility","pluralistic-ignorance","milgram-experiment"]
+      related:["milgram-experiment","spotlight-effect","fundamental-attribution-error"]
     },
     "cognitive-dissonance": {
       category:"Psychology", title:"Cognitive Dissonance",
@@ -44,10 +44,10 @@
       conversation:"The useful question is not whether someone is “on the Dunning–Kruger curve”; it is how accurately they can assess their own performance.",
       tags:["Metacognition","Expertise","DEBATED"],
       evidence:"Debated", source:"Kruger & Dunning (1999) — Journal of Personality and Social Psychology", url:"https://doi.org/10.1037/0022-3514.77.6.1121",
-      related:["metacognition","illusion-of-explanatory-depth","confirmation-bias"]
+      related:["confirmation-bias","spotlight-effect","fundamental-attribution-error"]
     },
     "stanford-prison": {
-      category:"Psychology", title:"The Lucifer Effect",
+      id:"lucifer-effect", category:"Psychology", title:"The Lucifer Effect",
       hook:"Can ordinary people become cruel when a situation gives them power—and what evidence supports that claim?",
       body:"Psychologist Philip Zimbardo popularised the phrase “the Lucifer Effect” to describe how situations and systems can influence people toward harmful behaviour. His account drew heavily on the 1971 Stanford Prison Experiment, in which student volunteers were assigned roles as guards or prisoners in a simulated prison. The study became famous as evidence that social roles can rapidly produce cruelty.\n\nBut the experiment is now heavily contested. Archival research and participant interviews have raised questions about instructions given to guards, researcher influence, the conduct of participants and whether the results support the sweeping conclusions often attached to them. The study should not be treated as clean proof that anyone will become abusive when handed authority. The broader question—how institutions, incentives and power shape behaviour—remains important, but it must be investigated with stronger evidence than this famous simulation can provide.\n\nZimbardo's wider argument about situational power remains influential in public discussion, but the prison study cannot carry the weight often placed on it. Separate the broad question from the weaknesses of this particular piece of evidence.",
       conversation:"A dramatic experiment can reveal a question worth studying without providing a reliable answer to it.",
@@ -78,7 +78,7 @@
       conversation:"You are the main character in your own experience, but not necessarily in everyone else's.",
       tags:["Social perception","Self-consciousness","ESTABLISHED"],
       evidence:"Established",source:"Gilovich, Medvec & Savitsky (2000) — The Spotlight Effect in Social Judgment",url:"https://doi.org/10.1037/0022-3514.78.2.211",
-      related:["illusion-of-transparency","fundamental-attribution-error","bystander-effect"]
+      related:["fundamental-attribution-error","bystander-effect","confirmation-bias"]
     },
     {
       id:"learned-helplessness",category:"Psychology",title:"Learned Helplessness",
@@ -87,7 +87,7 @@
       conversation:"A history of failure can teach someone that trying is pointless—even when the next situation is different.",
       tags:["Stress","Motivation","ESTABLISHED"],
       evidence:"Established",source:"Maier & Seligman (2016) — Learned Helplessness at Fifty",url:"https://doi.org/10.1037/rev0000033",
-      related:["self-efficacy","locus-of-control","spotlight-effect"]
+      related:["bystander-effect","cognitive-dissonance","lucifer-effect"]
     },
     {
       id:"fundamental-attribution-error",category:"Psychology",title:"The Fundamental Attribution Error",
@@ -96,7 +96,7 @@
       conversation:"We often give ourselves a backstory and give strangers a label.",
       tags:["Attribution","Social judgement","ESTABLISHED"],
       evidence:"Established",source:"Ross (1977) — The Intuitive Psychologist and His Shortcomings",url:"https://doi.org/10.1016/S0065-2601(08)60357-3",
-      related:["halo-effect","spotlight-effect","confirmation-bias"]
+      related:["spotlight-effect","confirmation-bias","bystander-effect"]
     }
   ];
 
