@@ -8,7 +8,7 @@
       conversation:"When you admire one quality in someone, ask whether you have evidence for the other qualities you are assigning to them.",
       tags:["Social judgement","Cognitive bias","ESTABLISHED"],evidence:"Established",
       source:"Nisbett & Wilson (1977) — The Halo Effect: Evidence for Unconscious Alteration of Judgments",url:"https://doi.org/10.1037/0022-3514.35.4.250",
-      related:["fundamental-attribution-error","confirmation-bias","spotlight-effect"]
+      related:["fundamental-attribution-error", "confirmation-bias", "spotlight-effect"]
     },
     {
       id:"mere-exposure",category:"Psychology",title:"The Mere Exposure Effect",
@@ -17,7 +17,7 @@
       conversation:"A thought can feel true because it is familiar; familiarity is not a fact-check.",
       tags:["Familiarity","Attitudes","ESTABLISHED"],evidence:"Established",
       source:"Zajonc (1968) — Attitudinal Effects of Mere Exposure",url:"https://doi.org/10.1037/h0025848",
-      related:["confirmation-bias","availability-heuristic","halo-effect"]
+      related:["confirmation-bias", "availability-heuristic", "halo-effect"]
     },
     {
       id:"false-consensus-effect",category:"Psychology",title:"The False Consensus Effect",
@@ -26,7 +26,7 @@
       conversation:"Your social circle is not a random sample of the population.",
       tags:["Social perception","Group behaviour","ESTABLISHED"],evidence:"Established",
       source:"Ross, Greene & House (1977) — The False Consensus Effect",url:"https://doi.org/10.1016/0022-1031(77)90049-X",
-      related:["pluralistic-ignorance","confirmation-bias","fundamental-attribution-error"]
+      related:["pluralistic-ignorance", "confirmation-bias", "fundamental-attribution-error"]
     },
     {
       id:"pluralistic-ignorance",category:"Psychology",title:"Pluralistic Ignorance",
@@ -35,7 +35,7 @@
       conversation:"A room full of silence does not necessarily mean a room full of agreement.",
       tags:["Group psychology","Social norms","ESTABLISHED"],evidence:"Established",
       source:"Miller (2023) — A Century of Pluralistic Ignorance",url:"https://doi.org/10.3389/frsps.2023.1260896",
-      related:["false-consensus-effect","bystander-effect","diffusion-of-responsibility"]
+      related:["false-consensus-effect", "bystander-effect", "diffusion-of-responsibility"]
     },
     {
       id:"diffusion-of-responsibility",category:"Psychology",title:"Diffusion of Responsibility",
@@ -44,7 +44,7 @@
       conversation:"Instead of shouting “Somebody help,” ask one identifiable person to call emergency services.",
       tags:["Bystander behaviour","Responsibility","ESTABLISHED"],evidence:"Established",
       source:"Darley & Latané (1968) — Bystander Intervention in Emergencies",url:"https://doi.org/10.1037/h0025589",
-      related:["bystander-effect","pluralistic-ignorance","milgram-experiment"]
+      related:["bystander-effect", "pluralistic-ignorance", "milgram-experiment"]
     },
     {
       id:"just-world-hypothesis",category:"Psychology",title:"The Just-World Hypothesis",
@@ -53,7 +53,7 @@
       conversation:"When someone suffers, ask whether your explanation describes what happened—or merely makes the world feel fairer.",
       tags:["Social psychology","Justice","ESTABLISHED"],evidence:"Established",
       source:"Lerner (1980) — The Belief in a Just World: A Fundamental Delusion",url:"https://doi.org/10.1007/978-1-4899-0448-5",
-      related:["fundamental-attribution-error","banality-of-evil","moral-luck"]
+      related:["fundamental-attribution-error", "banality-of-evil", "moral-luck"]
     },
     {
       id:"pygmalion-effect",category:"Psychology",title:"The Pygmalion Effect",
@@ -62,7 +62,7 @@
       conversation:"Expectations do not create ability by magic, but they can influence the conditions in which ability grows.",
       tags:["Expectations","Education","DEBATED"],evidence:"Debated",
       source:"Rosenthal & Jacobson (1968) — Pygmalion in the Classroom",url:"https://doi.org/10.1007/BF02322211",
-      related:["learned-helplessness","halo-effect","fundamental-attribution-error"]
+      related:["learned-helplessness", "halo-effect", "fundamental-attribution-error"]
     },
     {
       id:"endowment-effect",category:"Psychology",title:"The Endowment Effect",
@@ -71,7 +71,7 @@
       conversation:"Ask whether you would pay the same amount to acquire something that you now insist is worth keeping.",
       tags:["Decision-making","Ownership","ESTABLISHED"],evidence:"Established",
       source:"Kahneman, Knetsch & Thaler (1990) — Experimental Tests of the Endowment Effect",url:"https://doi.org/10.1086/261737",
-      related:["anchoring","concorde-fallacy","opportunity-cost"]
+      related:["anchoring", "concorde-fallacy", "opportunity-cost"]
     },
     {
       id:"illusion-explanatory-depth",category:"Psychology",title:"The Illusion of Explanatory Depth",
@@ -80,7 +80,7 @@
       conversation:"Before declaring that a system is simple, try explaining exactly how it works from beginning to end.",
       tags:["Metacognition","Learning","ESTABLISHED"],evidence:"Established",
       source:"Rozenblit & Keil (2002) — The Misunderstood Limits of Folk Science",url:"https://doi.org/10.1111/1467-9280.00442",
-      related:["feynman-technique","dunning-kruger","confirmation-bias"]
+      related:["feynman-technique", "dunning-kruger", "confirmation-bias"]
     },
     {
       id:"negativity-bias",category:"Psychology",title:"The Negativity Bias",
@@ -89,7 +89,7 @@
       conversation:"One painful criticism can dominate your memory without representing the whole picture.",
       tags:["Emotion","Attention","DEBATED"],evidence:"Debated",
       source:"Baumeister et al. (2001) — Bad Is Stronger Than Good",url:"https://doi.org/10.1037/1089-2680.5.4.323",
-      related:["availability-heuristic","spotlight-effect","confirmation-bias"]
+      related:["availability-heuristic", "spotlight-effect", "confirmation-bias"]
     }
   ];
 
