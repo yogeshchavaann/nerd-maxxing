@@ -37,10 +37,20 @@
     "Strange & Unexplained":"The Unexplained","Art & Culture":"Forgotten History"
   };
   topics.forEach(topic => { topic.category = categoryOverrides[topic.id] || legacyCategoryMap[topic.category] || "The Human Condition"; });
+  const topicIds = new Set(topics.map(topic => topic.id));
+  topics.forEach(topic => {
+    topic.related = (topic.related || []).filter(id => topicIds.has(id));
+  });
   const $ = id => document.getElementById(id);
   let current = topics[0];
   let history = [];
-  let saved = JSON.parse(localStorage.getItem("nerdmaxxing-saved") || "[]");
+  let saved = [];
+  try {
+    const stored = JSON.parse(localStorage.getItem("nerdmaxxing-saved") || "[]");
+    saved = Array.isArray(stored) ? stored.filter(id => typeof id === "string") : [];
+  } catch {
+    saved = [];
+  }
   let activeCategory = "All";
   let toastTimer;
 
