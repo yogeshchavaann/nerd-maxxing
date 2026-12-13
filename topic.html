@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f4f0" />
+  <meta name="description" content="Explore an evidence-led idea from Nerd Maxxing." />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Nerd Maxxing" />
+  <meta property="og:title" content="Nerd Maxxing — One idea at a time" />
+  <meta property="og:description" content="Know a little more. Say a little better." />
+  <title>Nerd Maxxing — One idea at a time</title>
+  <link rel="canonical" href="https://nerd-maxxing.pages.dev/topic.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="./index.html" aria-label="Nerd Maxxing home">NERD MAXXING<span class="wordmark-dot">.</span></a>
+      <nav class="header-nav" aria-label="Main navigation"><a href="./index.html#discover">Discover</a><a href="./index.html#categories">Topics</a><a href="./about.html">About</a></nav>
+    </header>
+    <main class="article-page" id="article">
+      <a class="article-back" href="./index.html">← BACK TO THE CURIOSITY INDEX</a>
+      <p>Loading this idea…</p>
+    </main>
+    <footer class="site-footer">
+      <a class="footer-wordmark" href="./index.html">NERD MAXXING<span>.</span></a>
+      <p>Know a little more. Say a little better.</p>
+      <nav class="footer-links" aria-label="Editorial information"><a href="./about.html">About</a><a href="./editorial-standards.html">Editorial standards</a><a href="./sources.html">Sources</a></nav>
+      <div class="footer-meta"><span>BUILT FOR THE CURIOUS</span><span>© <span id="year"></span> NERD MAXXING</span></div>
+    </footer>
+  </div>
+  <script src="./topics.js"></script>
+  <script src="./batch-01.js"></script>
+  <script src="./batch-02.js"></script>
+  <script src="./batch-03.js"></script>
+  <script src="./batch-04.js"></script>
+  <script src="./batch-05.js"></script>
+  <script src="./batch-06.js"></script>
+  <script src="./batch-07.js"></script>
+  <script src="./batch-08.js"></script>
+  <script src="./batch-09.js"></script>
+  <script src="./batch-10.js"></script>
+  <script>
+  (() => {
+    const topics = window.NERD_TOPICS || [];
+    const id = new URLSearchParams(location.search).get("id");
+    const topic = topics.find(item => item.id === id);
+    const root = document.getElementById("article");
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    if (!topic) {
+      document.title = "Topic not found — Nerd Maxxing";
+      root.innerHTML = '<a class="article-back" href="./index.html">← BACK TO THE CURIOSITY INDEX</a><h1>That idea seems to have wandered off.</h1><p class="article-hook">We could not find this topic. Head back to the index and discover another one.</p>';
+      return;
+    }
+    const overrides = {
+      "mkultra":"Forbidden Knowledge","tuskegee-study":"Forbidden Knowledge","stanford-prison-experiment-revisited":"Forbidden Knowledge","monster-study":"Forbidden Knowledge","unit-731":"Forbidden Knowledge","guatemala-experiments":"Forbidden Knowledge","henrietta-lacks-case":"Forbidden Knowledge","human-radiation-experiments":"Forbidden Knowledge","dark-side-intelligence-testing":"Forbidden Knowledge","replication-crisis":"Forbidden Knowledge",
+      "manufacturing-consent":"Power & Manipulation","manufacturing-enemies":"Power & Manipulation","panopticon":"Power & Manipulation","cobra-effect":"Power & Manipulation","thucydides-trap":"Power & Manipulation","goodharts-law":"Power & Manipulation","overton-window":"Power & Manipulation","streisand-effect":"Power & Manipulation","dictators-handbook":"Power & Manipulation","iron-law-of-oligarchy":"Power & Manipulation","prison-industrial-complex":"Power & Manipulation","regulatory-capture":"Power & Manipulation","principal-agent-problem":"Power & Manipulation","information-asymmetry":"Power & Manipulation","spiral-of-silence":"Power & Manipulation",
+      "placebo-effect":"The Human Condition","placebo-mystery-consciousness":"The Human Condition","feynman-technique":"The Human Condition","correlation-causation":"The Human Condition","illusion-of-transparency":"The Human Condition","simpsons-paradox":"Philosophy & Existentialism","lindy-effect":"Philosophy & Existentialism","overview-effect":"The Unexplained","pale-blue-dot":"The Unexplained","special-relativity":"The Unexplained","black-hole":"The Unexplained"
+    };
+    const legacy = {"Psychology":"The Human Condition","History":"Forgotten History","Philosophy":"Philosophy & Existentialism","Economics":"Power & Manipulation","Geopolitics":"Power & Manipulation","Technology":"Power & Manipulation","Intellectual":"Philosophy & Existentialism","Science":"The Unexplained","Strange & Unexplained":"The Unexplained","Art & Culture":"Forgotten History"};
+    const category = overrides[topic.id] || legacy[topic.category] || "The Human Condition";
+    const description = (topic.hook || topic.body).slice(0,155).replace(/\s+/g," ").trim();
+    document.title = topic.title + " — Nerd Maxxing";
+    document.querySelector('meta[name="description"]').content = description;
+    document.querySelector('meta[property="og:title"]').content = topic.title + " — Nerd Maxxing";
+    document.querySelector('meta[property="og:description"]').content = description;
+    document.querySelector('link[rel="canonical"]').href = location.origin + location.pathname + "?id=" + encodeURIComponent(topic.id);
+    const related = (topic.related || []).map(id => topics.find(item => item.id === id)).filter(Boolean);
+    const tags = (topic.tags || []).map(tag => '<span class="topic-tag">'+escapeHtml(tag)+'</span>').join("");
+    root.innerHTML = '<a class="article-back" href="./index.html">← BACK TO THE CURIOSITY INDEX</a>'+
+      '<div class="article-eyebrow">'+escapeHtml(category.toUpperCase())+' <span>·</span> '+escapeHtml((topic.evidence || "EDITORIAL EXPLAINER").toUpperCase())+'</div>'+
+      '<h1>'+escapeHtml(topic.title)+'</h1>'+
+      '<p class="article-hook">'+escapeHtml(topic.hook)+'</p>'+
+      '<div class="article-body">'+escapeHtml(topic.body)+'</div>'+
+      '<section class="article-conversation"><span>THINK ABOUT THIS</span><p>'+escapeHtml(topic.conversation)+'</p></section>'+
+      '<div class="article-tags">'+tags+'</div>'+
+      '<div class="article-source"><strong>Further reading</strong><br>'+escapeHtml(topic.source || "Source information")+'<br><a href="'+escapeHtml(topic.url || "#")+'" target="_blank" rel="noopener noreferrer">Open original source ↗</a></div>'+
+      (related.length?'<section class="related-topics"><h2>Follow the rabbit hole</h2><ul>'+related.map(item=>'<li><a href="./topic.html?id='+encodeURIComponent(item.id)+'">'+escapeHtml(item.title)+' ↗</a></li>').join("")+'</ul></section>':"")+
+      '<p style="margin-top:34px"><a class="article-back" href="./index.html#categories">EXPLORE ALL SIX PILLARS →</a></p>';
+    const schema={"@context":"https://schema.org","@type":"Article","headline":topic.title,"description":description,"articleSection":category,"publisher":{"@type":"Organization","name":"Nerd Maxxing"},"mainEntityOfPage":location.href};
+    const script=document.createElement("script");script.type="application/ld+json";script.textContent=JSON.stringify(schema);document.head.appendChild(script);
+  })();
+  </script>
+</body>
+</html>
