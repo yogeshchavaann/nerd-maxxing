@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nerd-maxxing.pages.dev/sitemap.xml
