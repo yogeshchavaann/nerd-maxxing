@@ -1,8 +1,41 @@
 (() => {
   const topics = window.NERD_TOPICS || [];
   const categories = [
-    ["History","Forgotten events & empires"],["Psychology","The machinery of the mind"],["Science","Space, nature & the unknown"],["Geopolitics","Power, borders & influence"],["Philosophy","Big questions, short answers"],["Economics","Money, markets & incentives"],["Technology","Ideas reshaping tomorrow"],["Strange & Unexplained","Mysteries & anomalies"],["Art & Culture","People, movements & meaning"],["Intellectual","Paradoxes & mental models"]
+    ["The Human Condition","Psychology, behaviour & the mind"],
+    ["Forgotten History","Events, people & forgotten chapters"],
+    ["Philosophy & Existentialism","Meaning, identity & impossible questions"],
+    ["Power & Manipulation","Institutions, influence & incentives"],
+    ["The Unexplained","Mysteries, science & unanswered questions"],
+    ["Forbidden Knowledge","Ethical failures & uncomfortable truths"]
   ];
+  const categoryOverrides = {
+    "mkultra":"Forbidden Knowledge","tuskegee-study":"Forbidden Knowledge",
+    "stanford-prison-experiment-revisited":"Forbidden Knowledge","monster-study":"Forbidden Knowledge",
+    "unit-731":"Forbidden Knowledge","guatemala-experiments":"Forbidden Knowledge",
+    "henrietta-lacks-case":"Forbidden Knowledge","human-radiation-experiments":"Forbidden Knowledge",
+    "dark-side-intelligence-testing":"Forbidden Knowledge","replication-crisis":"Forbidden Knowledge",
+    "manufacturing-consent":"Power & Manipulation","manufacturing-enemies":"Power & Manipulation",
+    "panopticon":"Power & Manipulation","cobra-effect":"Power & Manipulation",
+    "thucydides-trap":"Power & Manipulation","goodharts-law":"Power & Manipulation",
+    "overton-window":"Power & Manipulation","streisand-effect":"Power & Manipulation",
+    "dictators-handbook":"Power & Manipulation","iron-law-of-oligarchy":"Power & Manipulation",
+    "prison-industrial-complex":"Power & Manipulation","regulatory-capture":"Power & Manipulation",
+    "principal-agent-problem":"Power & Manipulation","information-asymmetry":"Power & Manipulation",
+    "spiral-of-silence":"Power & Manipulation","placebo-effect":"The Human Condition",
+    "placebo-mystery-consciousness":"The Human Condition","feynman-technique":"The Human Condition",
+    "correlation-causation":"The Human Condition","illusion-of-transparency":"The Human Condition",
+    "simpsons-paradox":"Philosophy & Existentialism","lindy-effect":"Philosophy & Existentialism",
+    "overview-effect":"The Unexplained","pale-blue-dot":"The Unexplained",
+    "special-relativity":"The Unexplained","black-hole":"The Unexplained"
+  };
+  const legacyCategoryMap = {
+    "Psychology":"The Human Condition","History":"Forgotten History",
+    "Philosophy":"Philosophy & Existentialism","Economics":"Power & Manipulation",
+    "Geopolitics":"Power & Manipulation","Technology":"Power & Manipulation",
+    "Intellectual":"Philosophy & Existentialism","Science":"The Unexplained",
+    "Strange & Unexplained":"The Unexplained","Art & Culture":"Forgotten History"
+  };
+  topics.forEach(topic => { topic.category = categoryOverrides[topic.id] || legacyCategoryMap[topic.category] || "The Human Condition"; });
   const $ = id => document.getElementById(id);
   let current = topics[0];
   let history = [];
@@ -35,6 +68,7 @@
     $("sourceLink").href=topic.url;
     $("sourceLink").textContent="Explore the source ↗";
     $("sourceCaption").textContent=topic.source;
+    $("standaloneLink").href="./topic.html?id="+encodeURIComponent(topic.id);
     $("saveButton").textContent=saved.includes(topic.id)?"♥":"♡";
     $("saveButton").classList.toggle("is-saved",saved.includes(topic.id));
     $("saveButton").setAttribute("aria-label",saved.includes(topic.id)?"Remove saved topic":"Save topic");
@@ -51,6 +85,16 @@
     activeCategory=name;renderCategories();
     const pool=filtered();if(pool.length)render(pool[Math.floor(Math.random()*pool.length)]);
     $("discover").scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  function renderSearchResults(query){
+    const box=$("searchResults");
+    const q=query.trim().toLowerCase();
+    if(!q){box.innerHTML="";box.hidden=true;return}
+    const matches=topics.filter(t=>(t.title+" "+t.hook+" "+t.category+" "+(t.tags||[]).join(" ")).toLowerCase().includes(q)).slice(0,10);
+    box.hidden=false;
+    box.innerHTML=matches.length
+      ? matches.map(t=>'<a class="search-result" href="./topic.html?id='+encodeURIComponent(t.id)+'"><span><strong>'+escapeHtml(t.title)+'</strong><small>'+escapeHtml(t.category)+'</small></span><span aria-hidden="true">↗</span></a>').join("")
+      : '<p class="search-empty">No matching ideas yet. Try another word.</p>';
   }
   function renderSaved(){
     $("savedCount").textContent=saved.length;
@@ -69,6 +113,7 @@
     $("discover").scrollIntoView({behavior:"smooth",block:"start"});
   });
   $("browseButton").addEventListener("click",()=>$("categories").scrollIntoView({behavior:"smooth"}));
+  $("topicSearch").addEventListener("input",e=>renderSearchResults(e.target.value));
   $("categoryGrid").addEventListener("click",e=>{const button=e.target.closest("[data-category]");if(button)setCategory(button.dataset.category)});
   $("saveButton").addEventListener("click",()=>{
     if(!current)return;
