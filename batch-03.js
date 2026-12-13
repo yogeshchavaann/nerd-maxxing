@@ -16,11 +16,7 @@
     "evidence": "Established",
     "source": "Baumeister & Leary (1995) — The Need to Belong",
     "url": "https://doi.org/10.1037/0033-2909.117.3.497",
-    "related": [
-      "pluralistic-ignorance",
-      "spotlight-effect",
-      "false-consensus-effect"
-    ]
+    "related": ["pluralistic-ignorance", "spotlight-effect", "false-consensus-effect"]
   },
   {
     "id": "digital-bystanders",
@@ -37,11 +33,7 @@
     "evidence": "Debated",
     "source": "Obermaier, Fawzi & Koch (2016) — Bystanding or Standing By?",
     "url": "https://doi.org/10.1177/1461444814563519",
-    "related": [
-      "diffusion-of-responsibility",
-      "bystander-effect",
-      "pluralistic-ignorance"
-    ]
+    "related": ["diffusion-of-responsibility", "bystander-effect", "pluralistic-ignorance"]
   },
   {
     "id": "memory-reconsolidation",
@@ -58,11 +50,7 @@
     "evidence": "Debated",
     "source": "Nader, Schafe & LeDoux (2000) — Fear Memories Require Protein Synthesis for Reconsolidation",
     "url": "https://doi.org/10.1038/35021052",
-    "related": [
-      "learned-helplessness",
-      "illusion-of-explanatory-depth",
-      "spotlight-effect"
-    ]
+    "related": ["learned-helplessness", "spotlight-effect"]
   },
   {
     "id": "psychology-of-scapegoating",
@@ -79,11 +67,7 @@
     "evidence": "Established",
     "source": "Rothschild et al. (2012) — A Dual-Motive Model of Scapegoating",
     "url": "https://doi.org/10.1037/a0027413",
-    "related": [
-      "false-consensus-effect",
-      "just-world-hypothesis",
-      "fundamental-attribution-error"
-    ]
+    "related": ["false-consensus-effect", "just-world-hypothesis", "fundamental-attribution-error"]
   },
   {
     "id": "illusion-of-transparency",
@@ -100,11 +84,7 @@
     "evidence": "Established",
     "source": "Gilovich, Savitsky & Medvec (1998) — The Illusion of Transparency",
     "url": "https://doi.org/10.1037/0022-3514.75.2.332",
-    "related": [
-      "spotlight-effect",
-      "fundamental-attribution-error",
-      "dunning-kruger"
-    ]
+    "related": ["spotlight-effect", "fundamental-attribution-error", "dunning-kruger"]
   },
   {
     "id": "dancing-plague-1518",
@@ -121,11 +101,7 @@
     "evidence": "Historical account",
     "source": "John C. Waller (2008) — In a Spin: The Mysterious Dancing Epidemic of 1518",
     "url": "https://doi.org/10.1016/j.endeavour.2008.05.001",
-    "related": [
-      "voynich-manuscript",
-      "defenestration-prague",
-      "radium-girls"
-    ]
+    "related": ["voynich-manuscript", "defenestration-prague", "radium-girls"]
   },
   {
     "id": "radium-girls",
@@ -142,11 +118,7 @@
     "evidence": "Historical account",
     "source": "U.S. National Archives — Records Related to Radium Dial Painters, 1917–1949",
     "url": "https://text-message.blogs.archives.gov/2018/01/04/the-radium-girls-at-the-national-archives/",
-    "related": [
-      "great-emu-war",
-      "defenestration-prague",
-      "dancing-plague-1518"
-    ]
+    "related": ["great-emu-war", "defenestration-prague", "dancing-plague-1518"]
   },
   {
     "id": "great-emu-war",
@@ -163,11 +135,7 @@
     "evidence": "Historical account",
     "source": "Australian National Maritime Museum — The Great Emu War",
     "url": "https://www.harbourtrust.gov.au/discover-and-learn/harbour-history/historical-people-and-landmarks/brigadier-gwynydd-meredith/",
-    "related": [
-      "radium-girls",
-      "dancing-plague-1518",
-      "defenestration-prague"
-    ]
+    "related": ["radium-girls", "dancing-plague-1518", "defenestration-prague"]
   },
   {
     "id": "voynich-manuscript",
@@ -184,11 +152,7 @@
     "evidence": "Unresolved",
     "source": "Yale Beinecke Library — The Beinecke Cipher (Voynich) Manuscript",
     "url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript",
-    "related": [
-      "dancing-plague-1518",
-      "defenestration-prague",
-      "great-emu-war"
-    ]
+    "related": ["dancing-plague-1518", "defenestration-prague", "great-emu-war"]
   },
   {
     "id": "defenestration-prague",
@@ -205,11 +169,7 @@
     "evidence": "Historical account",
     "source": "German History in Documents and Images — The War Begins: The Defenestration of Prague",
     "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-war-begins-the-defenestration-of-prague-may-1618",
-    "related": [
-      "dancing-plague-1518",
-      "radium-girls",
-      "great-emu-war"
-    ]
+    "related": ["dancing-plague-1518", "radium-girls", "great-emu-war"]
   }
 ];
   const existingIds = new Set(window.NERD_TOPICS.map(t => t.id));
