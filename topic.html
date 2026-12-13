@@ -7,6 +7,8 @@
   <meta name="description" content="Explore an evidence-led idea from Nerd Maxxing." />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Nerd Maxxing" />
+  <meta property="og:url" content="https://nerd-maxxing.pages.dev/topic.html" />
+  <meta name="twitter:card" content="summary" />
   <meta property="og:title" content="Nerd Maxxing — One idea at a time" />
   <meta property="og:description" content="Know a little more. Say a little better." />
   <title>Nerd Maxxing — One idea at a time</title>
@@ -68,6 +70,7 @@
     document.title = topic.title + " — Nerd Maxxing";
     document.querySelector('meta[name="description"]').content = description;
     document.querySelector('meta[property="og:title"]').content = topic.title + " — Nerd Maxxing";
+    document.querySelector('meta[property="og:url"]').content = location.origin + location.pathname + "?id=" + encodeURIComponent(topic.id);
     document.querySelector('meta[property="og:description"]').content = description;
     document.querySelector('link[rel="canonical"]').href = location.origin + location.pathname + "?id=" + encodeURIComponent(topic.id);
     const related = (topic.related || []).map(id => topics.find(item => item.id === id)).filter(Boolean);
