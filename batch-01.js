@@ -26,7 +26,7 @@
       conversation:"Sometimes the mind does not ask, “Was my decision right?” It asks, “How can I make my decision feel right?”",
       tags:["Social psychology","Belief and behaviour","ESTABLISHED"],
       evidence:"Established", source:"Festinger & Carlsmith (1959) — Cognitive Consequences of Forced Compliance", url:"https://doi.org/10.1037/h0041593",
-      related:["confirmation-bias","self-justification","sunk-cost-fallacy"]
+      related:["confirmation-bias","concorde-fallacy","banality-of-evil"]
     },
     "confirmation-bias": {
       category:"Psychology", title:"Confirmation Bias",
@@ -35,7 +35,7 @@
       conversation:"Before asking, “Where is the evidence for my view?”, ask, “What would convince me that my view is mistaken?”",
       tags:["Reasoning","Belief","ESTABLISHED"],
       evidence:"Established", source:"Nickerson (1998) — Confirmation Bias: A Ubiquitous Phenomenon in Many Guises", url:"https://doi.org/10.1037/1089-2680.2.2.175",
-      related:["cognitive-dissonance","motivated-reasoning","availability-heuristic"]
+      related:["cognitive-dissonance","availability-heuristic","dunning-kruger"]
     },
     "dunning-kruger": {
       category:"Psychology", title:"The Dunning–Kruger Effect",
