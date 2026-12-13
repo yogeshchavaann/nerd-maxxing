@@ -8,7 +8,7 @@
       conversation:"Arendt’s unsettling question is whether refusing to think critically can become a form of moral failure.",
       tags:["Political philosophy","Moral responsibility","DEBATED"],
       evidence:"Debated", source:"Stanford Encyclopedia of Philosophy — Hannah Arendt", url:"https://plato.stanford.edu/entries/arendt/",
-      related:["milgram-experiment","lucifer-effect","fundamental-attribution-error"]
+      related:["milgram-experiment", "lucifer-effect", "fundamental-attribution-error"]
     },
     "bystander-effect": {
       category:"Psychology", title:"The Bystander Effect",
@@ -17,7 +17,7 @@
       conversation:"In an emergency, give one specific person a clear task instead of appealing vaguely to the whole crowd.",
       tags:["Social psychology","Helping behaviour","ESTABLISHED"],
       evidence:"Established", source:"Fischer et al. (2011) — Psychological Bulletin", url:"https://doi.org/10.1037/a0023304",
-      related:["milgram-experiment","spotlight-effect","fundamental-attribution-error"]
+      related:["milgram-experiment", "spotlight-effect", "fundamental-attribution-error"]
     },
     "cognitive-dissonance": {
       category:"Psychology", title:"Cognitive Dissonance",
@@ -26,7 +26,7 @@
       conversation:"Sometimes the mind does not ask, “Was my decision right?” It asks, “How can I make my decision feel right?”",
       tags:["Social psychology","Belief and behaviour","ESTABLISHED"],
       evidence:"Established", source:"Festinger & Carlsmith (1959) — Cognitive Consequences of Forced Compliance", url:"https://doi.org/10.1037/h0041593",
-      related:["confirmation-bias","concorde-fallacy","banality-of-evil"]
+      related:["confirmation-bias", "concorde-fallacy", "banality-of-evil"]
     },
     "confirmation-bias": {
       category:"Psychology", title:"Confirmation Bias",
@@ -35,7 +35,7 @@
       conversation:"Before asking, “Where is the evidence for my view?”, ask, “What would convince me that my view is mistaken?”",
       tags:["Reasoning","Belief","ESTABLISHED"],
       evidence:"Established", source:"Nickerson (1998) — Confirmation Bias: A Ubiquitous Phenomenon in Many Guises", url:"https://doi.org/10.1037/1089-2680.2.2.175",
-      related:["cognitive-dissonance","availability-heuristic","dunning-kruger"]
+      related:["cognitive-dissonance", "availability-heuristic", "dunning-kruger"]
     },
     "dunning-kruger": {
       category:"Psychology", title:"The Dunning–Kruger Effect",
@@ -44,7 +44,7 @@
       conversation:"The useful question is not whether someone is “on the Dunning–Kruger curve”; it is how accurately they can assess their own performance.",
       tags:["Metacognition","Expertise","DEBATED"],
       evidence:"Debated", source:"Kruger & Dunning (1999) — Journal of Personality and Social Psychology", url:"https://doi.org/10.1037/0022-3514.77.6.1121",
-      related:["confirmation-bias","spotlight-effect","fundamental-attribution-error"]
+      related:["confirmation-bias", "spotlight-effect", "fundamental-attribution-error"]
     },
     "stanford-prison": {
       id:"lucifer-effect", category:"Psychology", title:"The Lucifer Effect",
@@ -53,7 +53,7 @@
       conversation:"A dramatic experiment can reveal a question worth studying without providing a reliable answer to it.",
       tags:["Social psychology","Research criticism","DEBATED"],
       evidence:"Debated", source:"Le Texier (2019) — Debunking the Stanford Prison Experiment", url:"https://doi.org/10.1037/amp0000401",
-      related:["milgram-experiment","banality-of-evil","bystander-effect"]
+      related:["milgram-experiment", "banality-of-evil", "bystander-effect"]
     }
   };
 
@@ -69,7 +69,7 @@
       conversation:"The experiment asks where personal responsibility sits when an authority figure takes responsibility for the instruction.",
       tags:["Obedience","Research ethics","ESTABLISHED"],
       evidence:"Established",source:"Milgram (1963) — Behavioral Study of Obedience",url:"https://doi.org/10.1037/h0040525",
-      related:["banality-of-evil","lucifer-effect","bystander-effect"]
+      related:["banality-of-evil", "lucifer-effect", "bystander-effect"]
     },
     {
       id:"spotlight-effect",category:"Psychology",title:"The Spotlight Effect",
@@ -78,7 +78,7 @@
       conversation:"You are the main character in your own experience, but not necessarily in everyone else's.",
       tags:["Social perception","Self-consciousness","ESTABLISHED"],
       evidence:"Established",source:"Gilovich, Medvec & Savitsky (2000) — The Spotlight Effect in Social Judgment",url:"https://doi.org/10.1037/0022-3514.78.2.211",
-      related:["fundamental-attribution-error","bystander-effect","confirmation-bias"]
+      related:["fundamental-attribution-error", "bystander-effect", "confirmation-bias"]
     },
     {
       id:"learned-helplessness",category:"Psychology",title:"Learned Helplessness",
@@ -87,7 +87,7 @@
       conversation:"A history of failure can teach someone that trying is pointless—even when the next situation is different.",
       tags:["Stress","Motivation","ESTABLISHED"],
       evidence:"Established",source:"Maier & Seligman (2016) — Learned Helplessness at Fifty",url:"https://doi.org/10.1037/rev0000033",
-      related:["bystander-effect","cognitive-dissonance","lucifer-effect"]
+      related:["bystander-effect", "cognitive-dissonance", "lucifer-effect"]
     },
     {
       id:"fundamental-attribution-error",category:"Psychology",title:"The Fundamental Attribution Error",
@@ -96,7 +96,7 @@
       conversation:"We often give ourselves a backstory and give strangers a label.",
       tags:["Attribution","Social judgement","ESTABLISHED"],
       evidence:"Established",source:"Ross (1977) — The Intuitive Psychologist and His Shortcomings",url:"https://doi.org/10.1016/S0065-2601(08)60357-3",
-      related:["spotlight-effect","confirmation-bias","bystander-effect"]
+      related:["spotlight-effect", "confirmation-bias", "bystander-effect"]
     }
   ];
 
