@@ -16,11 +16,7 @@
     "evidence": "Established",
     "source": "Mackinac Center — An Introduction to the Overton Window",
     "url": "https://www.mackinac.org/7504",
-    "related": [
-      "manufacturing-consent",
-      "spiral-of-silence",
-      "thucydides-trap"
-    ]
+    "related": ["manufacturing-consent", "spiral-of-silence", "thucydides-trap"]
   },
   {
     "id": "streisand-effect",
@@ -37,11 +33,7 @@
     "evidence": "Historical Account",
     "source": "California Coastal Records Project — Streisand lawsuit history",
     "url": "https://www.californiacoastline.org/streisand/lawsuit.html",
-    "related": [
-      "manufacturing-consent",
-      "panopticon",
-      "goodharts-law"
-    ]
+    "related": ["manufacturing-consent", "panopticon", "goodharts-law"]
   },
   {
     "id": "dictators-handbook",
@@ -58,11 +50,7 @@
     "evidence": "Debated",
     "source": "Hachette / PublicAffairs — The Dictator's Handbook",
     "url": "https://www.hachettebookgroup.com/titles/bruce-bueno-de-mesquita/the-dictators-handbook/9781541701366/",
-    "related": [
-      "iron-law-of-oligarchy",
-      "principal-agent-problem",
-      "manufacturing-consent"
-    ]
+    "related": ["iron-law-of-oligarchy", "principal-agent-problem", "manufacturing-consent"]
   },
   {
     "id": "iron-law-of-oligarchy",
@@ -79,11 +67,7 @@
     "evidence": "Debated",
     "source": "Wiley — Robert Michels, the iron law of oligarchy and dynamic democracy",
     "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/1467-8675.12494",
-    "related": [
-      "dictators-handbook",
-      "panopticon",
-      "manufacturing-consent"
-    ]
+    "related": ["dictators-handbook", "panopticon", "manufacturing-consent"]
   },
   {
     "id": "manufacturing-enemies",
@@ -100,11 +84,7 @@
     "evidence": "Historical Account",
     "source": "United States Holocaust Memorial Museum — Defining the Enemy",
     "url": "https://encyclopedia.ushmm.org/content/en/article/defining-the-enemy",
-    "related": [
-      "manufacturing-consent",
-      "banality-of-evil",
-      "spiral-of-silence"
-    ]
+    "related": ["manufacturing-consent", "banality-of-evil", "spiral-of-silence"]
   },
   {
     "id": "prison-industrial-complex",
@@ -121,11 +101,7 @@
     "evidence": "Debated",
     "source": "Critical Resistance — What is the Prison Industrial Complex?",
     "url": "https://criticalresistance.org/mission-vision/not-so-common-language/",
-    "related": [
-      "dictators-handbook",
-      "regulatory-capture",
-      "principal-agent-problem"
-    ]
+    "related": ["dictators-handbook", "regulatory-capture", "principal-agent-problem"]
   },
   {
     "id": "regulatory-capture",
@@ -142,11 +118,7 @@
     "evidence": "Established",
     "source": "Stigler (1971) — The Theory of Economic Regulation",
     "url": "https://www.journals.uchicago.edu/doi/10.1086/466979",
-    "related": [
-      "manufacturing-consent",
-      "information-asymmetry",
-      "principal-agent-problem"
-    ]
+    "related": ["manufacturing-consent", "information-asymmetry", "principal-agent-problem"]
   },
   {
     "id": "principal-agent-problem",
@@ -163,11 +135,7 @@
     "evidence": "Established",
     "source": "Jensen & Meckling (1976) — Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure",
     "url": "https://doi.org/10.1016/0304-405X(76)90026-X",
-    "related": [
-      "goodharts-law",
-      "regulatory-capture",
-      "dictators-handbook"
-    ]
+    "related": ["goodharts-law", "regulatory-capture", "dictators-handbook"]
   },
   {
     "id": "information-asymmetry",
@@ -184,11 +152,7 @@
     "evidence": "Established",
     "source": "Akerlof (1970) — The Market for 'Lemons': Quality Uncertainty and the Market Mechanism",
     "url": "https://doi.org/10.2307/1879431",
-    "related": [
-      "principal-agent-problem",
-      "regulatory-capture",
-      "goodharts-law"
-    ]
+    "related": ["principal-agent-problem", "regulatory-capture", "goodharts-law"]
   },
   {
     "id": "spiral-of-silence",
@@ -205,11 +169,7 @@
     "evidence": "Debated",
     "source": "Noelle-Neumann (1974) — The Spiral of Silence: A Theory of Public Opinion",
     "url": "https://doi.org/10.1111/j.1460-2466.1974.tb00367.x",
-    "related": [
-      "overton-window",
-      "manufacturing-consent",
-      "illusion-of-transparency"
-    ]
+    "related": ["overton-window", "manufacturing-consent", "illusion-of-transparency"]
   }
 ];
   const existingIds = new Set(window.NERD_TOPICS.map(topic => topic.id));
