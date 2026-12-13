@@ -16,11 +16,7 @@
     "evidence": "Debated",
     "source": "The Economist — The Cobra Effect and perverse incentives",
     "url": "https://www.economist.com/",
-    "related": [
-      "goodharts-law",
-      "principal-agent-problem",
-      "tragedy-of-commons"
-    ]
+    "related": ["goodharts-law", "principal-agent-problem", "tragedy-of-commons"]
   },
   {
     "id": "moral-luck",
@@ -37,11 +33,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — Moral Luck",
     "url": "https://plato.stanford.edu/entries/moral-luck/",
-    "related": [
-      "problem-of-free-will",
-      "trolley-problem",
-      "ring-of-gyges"
-    ]
+    "related": ["problem-of-free-will", "trolley-problem", "ring-of-gyges"]
   }
 ];
   const additions = [
@@ -60,11 +52,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — Other Minds",
     "url": "https://plato.stanford.edu/entries/other-minds/",
-    "related": [
-      "chinese-room",
-      "problem-of-free-will",
-      "experience-machine"
-    ]
+    "related": ["chinese-room", "problem-of-free-will", "experience-machine"]
   },
   {
     "id": "teletransportation-paradox",
@@ -81,11 +69,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — Personal Identity",
     "url": "https://plato.stanford.edu/entries/identity-personal/",
-    "related": [
-      "ship-of-theseus",
-      "problem-of-other-minds",
-      "chinese-room"
-    ]
+    "related": ["ship-of-theseus", "problem-of-other-minds", "chinese-room"]
   },
   {
     "id": "absurd-hero",
@@ -102,11 +86,7 @@
     "evidence": "Established",
     "source": "Stanford Encyclopedia of Philosophy — Albert Camus",
     "url": "https://plato.stanford.edu/entries/camus/",
-    "related": [
-      "absurdism",
-      "eternal-recurrence",
-      "problem-of-evil"
-    ]
+    "related": ["absurdism", "eternal-recurrence", "problem-of-evil"]
   },
   {
     "id": "omnipotence-paradox",
@@ -123,11 +103,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — Omnipotence",
     "url": "https://plato.stanford.edu/entries/omnipotence/",
-    "related": [
-      "problem-of-evil",
-      "euthyphro-dilemma",
-      "sorites-paradox"
-    ]
+    "related": ["problem-of-evil", "euthyphro-dilemma", "sorites-paradox"]
   },
   {
     "id": "panopticon",
@@ -144,11 +120,7 @@
     "evidence": "Established",
     "source": "Stanford Encyclopedia of Philosophy — Michel Foucault",
     "url": "https://plato.stanford.edu/entries/foucault/",
-    "related": [
-      "manufacturing-consent",
-      "overton-window",
-      "spiral-of-silence"
-    ]
+    "related": ["manufacturing-consent", "overton-window", "spiral-of-silence"]
   },
   {
     "id": "manufacturing-consent",
@@ -165,11 +137,7 @@
     "evidence": "Debated",
     "source": "Herman & Chomsky — Manufacturing Consent: The Political Economy of the Mass Media",
     "url": "https://www.penguinrandomhouse.com/books/329435/manufacturing-consent-by-edward-s-herman-and-noam-chomsky/",
-    "related": [
-      "panopticon",
-      "spiral-of-silence",
-      "overton-window"
-    ]
+    "related": ["panopticon", "spiral-of-silence", "overton-window"]
   },
   {
     "id": "thucydides-trap",
@@ -186,11 +154,7 @@
     "evidence": "Debated",
     "source": "Graham Allison — The Thucydides Trap: Are the U.S. and China Headed for War?",
     "url": "https://www.belfercenter.org/thucydides-trap",
-    "related": [
-      "panopticon",
-      "manufacturing-consent",
-      "prisoners-dilemma"
-    ]
+    "related": ["panopticon", "manufacturing-consent", "prisoners-dilemma"]
   },
   {
     "id": "goodharts-law",
@@ -207,11 +171,7 @@
     "evidence": "Established",
     "source": "Goodhart (1975) — Problems of Monetary Management: The U.K. Experience",
     "url": "https://www.bankofengland.co.uk/quarterly-bulletin/1975/q3/problems-of-monetary-management-the-uk-experience",
-    "related": [
-      "cobra-effect",
-      "principal-agent-problem",
-      "manufacturing-consent"
-    ]
+    "related": ["cobra-effect", "principal-agent-problem", "manufacturing-consent"]
   }
 ];
   for (const replacement of replacements) {
