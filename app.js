@@ -1,6 +1,7 @@
 (() => {
   const topics = window.NERD_TOPICS || [];
   const categories = [
+    ["All","Every idea in the collection"],
     ["The Human Condition","Psychology, behaviour & the mind"],
     ["Forgotten History","Events, people & forgotten chapters"],
     ["Philosophy & Existentialism","Meaning, identity & impossible questions"],
@@ -77,8 +78,9 @@
   function shuffle(){const next=pickRandom();history.push(current?.id);render(next)}
   function renderCategories(){
     $("categoryGrid").innerHTML=categories.map((c,i)=>{
-      const count=topics.filter(t=>t.category===c[0]).length;
-      return '<button class="category-tile '+(activeCategory===c[0]?"active":"")+'" data-category="'+escapeHtml(c[0])+'" type="button"><span class="category-index">'+String(i+1).padStart(2,"0")+'</span><span class="category-name">'+escapeHtml(c[0])+'</span><span class="category-description">'+escapeHtml(c[1])+' · '+count+' ideas</span></button>';
+      const count=c[0]==="All"?topics.length:topics.filter(t=>t.category===c[0]).length;
+      const label=c[0]==="All"?"All topics":c[0];
+      return '<button class="category-tile '+(activeCategory===c[0]?"active":"")+'" data-category="'+escapeHtml(c[0])+'" type="button"><span class="category-index">'+String(i===0?0:i).padStart(2,"0")+'</span><span class="category-name">'+escapeHtml(label)+'</span><span class="category-description">'+escapeHtml(c[1])+' · '+count+' ideas</span></button>';
     }).join("");
   }
   function setCategory(name){
