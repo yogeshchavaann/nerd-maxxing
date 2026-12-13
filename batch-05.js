@@ -16,11 +16,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — Identity Over Time",
     "url": "https://plato.stanford.edu/entries/identity-time/",
-    "related": [
-      "personal-identity",
-      "teletransportation",
-      "sorites-paradox"
-    ]
+    "related": ["sorites-paradox"]
   }
 ];
   const additions = [
@@ -39,11 +35,7 @@
     "evidence": "Historical account",
     "source": "Bilal & Tubbs (2016) — Popes convict dead Pope Twice! The unbelievable Cadaver Synod",
     "url": "https://doi.org/10.1002/ca.22678",
-    "related": [
-      "affair-of-poisons",
-      "defenestration-prague",
-      "library-alexandria"
-    ]
+    "related": ["affair-of-poisons", "defenestration-prague", "library-alexandria"]
   },
   {
     "id": "great-stink-1858",
@@ -60,11 +52,7 @@
     "evidence": "Established",
     "source": "Historic England — The Great Stink: A Victorian Solution to the Problem of London's Waste",
     "url": "https://historicengland.org.uk/images-books/archive/collections/photographs/the-great-stink/",
-    "related": [
-      "great-molasses-flood",
-      "radium-girls",
-      "year-without-summer"
-    ]
+    "related": ["great-molasses-flood", "radium-girls", "year-without-summer"]
   },
   {
     "id": "boston-police-strike-1919",
@@ -81,11 +69,7 @@
     "evidence": "Historical account",
     "source": "Joseph E. Slater (2004) — The Boston Police Strike of 1919",
     "url": "https://doi.org/10.7591/cornell/9780801440120.003.0002",
-    "related": [
-      "radium-girls",
-      "cod-wars",
-      "great-stink-1858"
-    ]
+    "related": ["radium-girls", "cod-wars", "great-stink-1858"]
   },
   {
     "id": "dutch-hunger-winter",
@@ -102,11 +86,7 @@
     "evidence": "Historical account",
     "source": "De Zwarte (2020) — The Hunger Winter: Fighting Famine in the Occupied Netherlands, 1944–1945",
     "url": "https://doi.org/10.1017/9781108872515",
-    "related": [
-      "year-without-summer",
-      "radium-girls",
-      "taiping-rebellion"
-    ]
+    "related": ["year-without-summer", "radium-girls", "taiping-rebellion"]
   },
   {
     "id": "roanoke-colony",
@@ -123,11 +103,7 @@
     "evidence": "Unresolved",
     "source": "U.S. National Park Service — Major Theories of the Lost Colony",
     "url": "https://www.nps.gov/fora/learn/historyculture/major-theories-of-the-lost-colony.htm",
-    "related": [
-      "voynich-manuscript",
-      "library-alexandria",
-      "cadaver-synod"
-    ]
+    "related": ["voynich-manuscript", "library-alexandria", "cadaver-synod"]
   },
   {
     "id": "absurdism",
@@ -144,11 +120,7 @@
     "evidence": "Established",
     "source": "Stanford Encyclopedia of Philosophy — Albert Camus",
     "url": "https://plato.stanford.edu/entries/camus/",
-    "related": [
-      "eternal-recurrence",
-      "ship-of-theseus",
-      "problem-of-evil"
-    ]
+    "related": ["eternal-recurrence", "ship-of-theseus", "problem-of-evil"]
   },
   {
     "id": "eternal-recurrence",
@@ -165,11 +137,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — Nietzsche",
     "url": "https://plato.stanford.edu/entries/nietzsche/",
-    "related": [
-      "absurdism",
-      "ship-of-theseus",
-      "problem-of-evil"
-    ]
+    "related": ["absurdism", "ship-of-theseus", "problem-of-evil"]
   },
   {
     "id": "trolley-problem",
@@ -186,11 +154,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — Doing vs. Allowing Harm",
     "url": "https://plato.stanford.edu/entries/doing-allowing/",
-    "related": [
-      "problem-of-evil",
-      "absurdism",
-      "ship-of-theseus"
-    ]
+    "related": ["problem-of-evil", "absurdism", "ship-of-theseus"]
   },
   {
     "id": "problem-of-evil",
@@ -207,11 +171,7 @@
     "evidence": "Debated",
     "source": "Stanford Encyclopedia of Philosophy — The Problem of Evil",
     "url": "https://plato.stanford.edu/entries/evil/",
-    "related": [
-      "absurdism",
-      "trolley-problem",
-      "eternal-recurrence"
-    ]
+    "related": ["absurdism", "trolley-problem", "eternal-recurrence"]
   }
 ];
   for (const replacement of replacements) {
