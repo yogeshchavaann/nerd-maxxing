@@ -53,7 +53,7 @@
       conversation:"A dramatic experiment can reveal a question worth studying without providing a reliable answer to it.",
       tags:["Social psychology","Research criticism","DEBATED"],
       evidence:"Debated", source:"Le Texier (2019) — Debunking the Stanford Prison Experiment", url:"https://doi.org/10.1037/amp0000401",
-      related:["milgram-experiment","banality-of-evil","obedience"]
+      related:["milgram-experiment","banality-of-evil","bystander-effect"]
     }
   };
 
