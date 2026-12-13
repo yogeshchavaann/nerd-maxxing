@@ -9,10 +9,12 @@
   <meta property="og:site_name" content="Nerd Maxxing" />
   <meta property="og:url" content="https://nerd-maxxing.pages.dev/topic.html" />
   <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Nerd Maxxing — Explore an idea" />
+  <meta name="twitter:description" content="Evidence-led explainers on psychology, history, philosophy and big ideas." />
   <meta property="og:title" content="Nerd Maxxing — One idea at a time" />
   <meta property="og:description" content="Know a little more. Say a little better." />
   <title>Nerd Maxxing — One idea at a time</title>
-  <link rel="canonical" href="https://nerd-maxxing.pages.dev/topic.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -56,6 +58,7 @@
     const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
     if (!topic) {
       document.title = "Topic not found — Nerd Maxxing";
+      const robots = document.createElement("meta"); robots.name = "robots"; robots.content = "noindex,follow"; document.head.appendChild(robots);
       root.innerHTML = '<a class="article-back" href="./index.html">← BACK TO THE CURIOSITY INDEX</a><h1>That idea seems to have wandered off.</h1><p class="article-hook">We could not find this topic. Head back to the index and discover another one.</p>';
       return;
     }
@@ -72,7 +75,13 @@
     document.querySelector('meta[property="og:title"]').content = topic.title + " — Nerd Maxxing";
     document.querySelector('meta[property="og:url"]').content = location.origin + location.pathname + "?id=" + encodeURIComponent(topic.id);
     document.querySelector('meta[property="og:description"]').content = description;
-    document.querySelector('link[rel="canonical"]').href = location.origin + location.pathname + "?id=" + encodeURIComponent(topic.id);
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) { canonical = document.createElement("link"); canonical.rel = "canonical"; document.head.appendChild(canonical); }
+    canonical.href = location.origin + location.pathname + "?id=" + encodeURIComponent(topic.id);
+    const twitterTitle = document.querySelector('meta[name="twitter:title"]');
+    const twitterDescription = document.querySelector('meta[name="twitter:description"]');
+    if (twitterTitle) twitterTitle.content = topic.title + " — Nerd Maxxing";
+    if (twitterDescription) twitterDescription.content = description;
     const related = (topic.related || []).map(id => topics.find(item => item.id === id)).filter(Boolean);
     const tags = (topic.tags || []).map(tag => '<span class="topic-tag">'+escapeHtml(tag)+'</span>').join("");
     root.innerHTML = '<a class="article-back" href="./index.html">← BACK TO THE CURIOSITY INDEX</a>'+
@@ -86,7 +95,20 @@
       (related.length?'<section class="related-topics"><h2>Follow the rabbit hole</h2><ul>'+related.map(item=>'<li><a href="./topic.html?id='+encodeURIComponent(item.id)+'">'+escapeHtml(item.title)+' ↗</a></li>').join("")+'</ul></section>':"")+
       '<p style="margin-top:34px"><a class="article-back" href="./index.html#categories">EXPLORE ALL SIX PILLARS →</a></p>';
     const schema={"@context":"https://schema.org","@type":"Article","headline":topic.title,"description":description,"articleSection":category,"publisher":{"@type":"Organization","name":"Nerd Maxxing"},"mainEntityOfPage":location.href};
+    schema.inLanguage = "en";
+    schema.isAccessibleForFree = true;
+    schema.articleBody = topic.body;
+    schema.keywords = (topic.tags || []).join(", ");
     const script=document.createElement("script");script.type="application/ld+json";script.textContent=JSON.stringify(schema);document.head.appendChild(script);
+    const breadcrumb = {
+      "@context":"https://schema.org","@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Home","item":location.origin+"/"},
+        {"@type":"ListItem","position":2,"name":category,"item":location.origin+"/#categories"},
+        {"@type":"ListItem","position":3,"name":topic.title,"item":location.href}
+      ]
+    };
+    const breadcrumbScript=document.createElement("script");breadcrumbScript.type="application/ld+json";breadcrumbScript.textContent=JSON.stringify(breadcrumb);document.head.appendChild(breadcrumbScript);
   })();
   </script>
 </body>
