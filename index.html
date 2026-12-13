@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f4f0" />
+  <meta name="description" content="Small, fascinating ideas for better conversations. Explore psychology, history, science, philosophy and unexpected rabbit holes in minutes." />
+  <meta property="og:title" content="Nerd Maxxing — Feed your curiosity" />
+  <meta property="og:description" content="Know a little more. Say a little better." />
+  <title>Nerd Maxxing — Feed your curiosity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"Nerd Maxxing","description":"Quick, thoughtful knowledge for better conversations.","inLanguage":"en"}
+  </script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Nerd Maxxing home">NERD MAXXING<span class="wordmark-dot">.</span></a>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="#discover">Discover</a>
+        <a href="#categories">Topics</a>
+        <button class="saved-nav" id="savedToggle" type="button">Saved <span id="savedCount">0</span></button>
+      </nav>
+      <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+      <section class="intro" id="discover">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE CURIOSITY INDEX <span class="eyebrow-line"></span></div>
+        <h1>Feed your<br><em>curiosity.</em></h1>
+        <p class="intro-copy">Interesting ideas for interesting conversations.<br class="desktop-break"> A little knowledge goes a long way.</p>
+        <div class="intro-actions">
+          <button class="primary-button" id="shuffleButton" type="button">Surprise me <span aria-hidden="true">↗</span></button>
+          <button class="text-button" id="browseButton" type="button">Browse topics <span aria-hidden="true">↓</span></button>
+        </div>
+        <div class="micro-copy"><span class="pulse-dot"></span> ONE GOOD IDEA AT A TIME</div>
+      </section>
+
+      <section class="discovery-layout" aria-label="Topic discovery">
+        <aside class="ad-rail ad-rail-left" aria-label="Advertisement space">
+          <div class="ad-placeholder"><span>ADVERTISEMENT</span><small>SPACE RESERVED</small></div>
+        </aside>
+
+        <div class="main-column">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker">YOUR NEXT CONVERSATION</div>
+              <h2 id="feedHeading">A thought worth stealing.</h2>
+            </div>
+            <div class="topic-count" id="topicCount">01 / 030</div>
+          </div>
+
+          <article class="topic-card" id="topicCard" aria-live="polite">
+            <div class="card-topline">
+              <span class="category-label" id="topicCategory">PSYCHOLOGY</span>
+              <span class="read-time" id="readTime">2 MIN READ</span>
+            </div>
+            <div class="card-content">
+              <div class="topic-number" id="topicNumber">01</div>
+              <h3 id="topicTitle">The Concorde Fallacy</h3>
+              <p class="topic-hook" id="topicHook">Why do we keep investing in something simply because we've already invested so much?</p>
+              <div class="thin-rule"></div>
+              <p class="topic-body" id="topicBody"></p>
+              <div class="conversation-note">
+                <span class="note-icon">↳</span>
+                <div><span class="note-label">DROP THIS IN A CONVERSATION</span><p id="conversationLine"></p></div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <div class="topic-tags" id="topicTags"></div>
+              <div class="card-actions">
+                <button class="icon-button" id="copyButton" type="button" aria-label="Copy topic" title="Copy topic">⧉</button>
+                <button class="icon-button" id="saveButton" type="button" aria-label="Save topic" title="Save topic">♡</button>
+                <button class="next-button" id="nextButton" type="button">NEXT IDEA <span>→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <div class="source-row">
+            <span class="source-label">GO DEEPER</span>
+            <a id="sourceLink" href="https://plato.stanford.edu/" target="_blank" rel="noopener noreferrer">Explore the source ↗</a>
+            <span class="source-caption" id="sourceCaption">A starting point for further reading</span>
+          </div>
+
+          <div class="ad-placeholder ad-bottom" aria-label="Bottom advertisement space">
+            <span>ADVERTISEMENT</span><small>RESPONSIVE BOTTOM AD SLOT</small>
+          </div>
+        </div>
+
+        <aside class="ad-rail ad-rail-right" aria-label="Advertisement space">
+          <div class="ad-placeholder"><span>ADVERTISEMENT</span><small>SPACE RESERVED</small></div>
+        </aside>
+      </section>
+
+      <section class="categories-section" id="categories">
+        <div class="section-kicker">PICK YOUR POISON</div>
+        <div class="categories-heading"><h2>Choose a rabbit hole.</h2><span>10 WORLDS. ENDLESS CURIOSITY.</span></div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </section>
+
+      <section class="rabbit-section">
+        <div class="rabbit-copy">
+          <div class="section-kicker">THE INTERNET IS A STRANGE PLACE</div>
+          <h2>One idea leads<br>to <em>another.</em></h2>
+          <p>Follow a thought down the rabbit hole. Find unexpected connections between seemingly unrelated ideas.</p>
+        </div>
+        <div class="rabbit-action">
+          <span class="rabbit-symbol">↘</span>
+          <button class="outline-button" id="rabbitButton" type="button">Take me somewhere <span>↗</span></button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-wordmark" href="#">NERD MAXXING<span>.</span></a>
+      <p>Know a little more. Say a little better.</p>
+      <div class="footer-meta"><span>BUILT FOR THE CURIOUS</span><span>© <span id="year"></span> NERD MAXXING</span></div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./topics.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
