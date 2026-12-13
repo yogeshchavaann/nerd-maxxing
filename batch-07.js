@@ -21,6 +21,27 @@
       "principal-agent-problem",
       "tragedy-of-commons"
     ]
+  },
+  {
+    "id": "moral-luck",
+    "category": "Philosophy",
+    "title": "Moral Luck",
+    "hook": "Should two people be judged differently when the only difference is how chance shaped the outcome?",
+    "body": "Moral luck describes situations in which factors outside a person's control appear to influence how much praise or blame they receive. Imagine two drivers who are equally careless. One reaches home without incident; the other accidentally hits a pedestrian who steps into the road. The drivers made the same risky choice, yet the consequences—and often our judgements of them—are very different.\\n\\nPhilosopher Thomas Nagel helped frame the problem by examining how luck affects the circumstances, causes, character and results of our actions. The tension is clear: ordinary moral thinking says people should be judged only for what they control, but real judgements often respond to outcomes shaped by chance. Some philosophers argue that responsibility should track intention and reasonable risk, while others think consequences legitimately matter even when they are not fully controlled. Moral luck does not mean all outcomes are morally equivalent. It asks whether our standards of responsibility are consistent when chance changes what happens after a decision.",
+    "conversation": "If two people take the same risk but only one causes harm, are they equally blameworthy?",
+    "tags": [
+      "Ethics",
+      "Responsibility",
+      "DEBATED"
+    ],
+    "evidence": "Debated",
+    "source": "Stanford Encyclopedia of Philosophy — Moral Luck",
+    "url": "https://plato.stanford.edu/entries/moral-luck/",
+    "related": [
+      "problem-of-free-will",
+      "trolley-problem",
+      "ring-of-gyges"
+    ]
   }
 ];
   const additions = [
@@ -85,27 +106,6 @@
       "absurdism",
       "eternal-recurrence",
       "problem-of-evil"
-    ]
-  },
-  {
-    "id": "moral-luck",
-    "category": "Philosophy",
-    "title": "Moral Luck",
-    "hook": "Should two people be judged differently when the only difference is how chance shaped the outcome?",
-    "body": "Moral luck describes situations in which factors outside a person's control appear to influence how much praise or blame they receive. Imagine two drivers who are equally careless. One reaches home without incident; the other accidentally hits a pedestrian who steps into the road. The drivers made the same risky choice, yet the consequences—and often our judgements of them—are very different.\\n\\nPhilosopher Thomas Nagel helped frame the problem by examining how luck affects the circumstances, causes, character and results of our actions. The tension is clear: ordinary moral thinking says people should be judged only for what they control, but real judgements often respond to outcomes shaped by chance. Some philosophers argue that responsibility should track intention and reasonable risk, while others think consequences legitimately matter even when they are not fully controlled. Moral luck does not mean all outcomes are morally equivalent. It asks whether our standards of responsibility are consistent when chance changes what happens after a decision.",
-    "conversation": "If two people take the same risk but only one causes harm, are they equally blameworthy?",
-    "tags": [
-      "Ethics",
-      "Responsibility",
-      "DEBATED"
-    ],
-    "evidence": "Debated",
-    "source": "Stanford Encyclopedia of Philosophy — Moral Luck",
-    "url": "https://plato.stanford.edu/entries/moral-luck/",
-    "related": [
-      "problem-of-free-will",
-      "trolley-problem",
-      "ring-of-gyges"
     ]
   },
   {
