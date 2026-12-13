@@ -38,7 +38,13 @@
         <p class="intro-copy">Psychology, history, philosophy, power and the unexplained —<br class="desktop-break"> explained in simple, interesting terms.</p>
         <div class="intro-actions">
           <button class="primary-button" id="shuffleButton" type="button">Surprise me <span aria-hidden="true">↗</span></button>
-          <button class="text-button" id="browseButton" type="button">Browse topics <span aria-hidden="true">↓</span></button>
+          <div class="browse-wrap">
+            <button class="text-button browse-button" id="browseButton" type="button" aria-expanded="false" aria-controls="topicPicker">Browse topics <span aria-hidden="true">↓</span></button>
+            <div class="topic-picker" id="topicPicker" hidden>
+              <div class="topic-picker-head"><div><strong>Browse all ideas</strong><small id="pickerCount">123 topics in the collection</small></div><button type="button" id="closePicker" aria-label="Close topic list">×</button></div>
+              <div class="topic-picker-list" id="topicPickerList" role="listbox" aria-label="All topics"></div>
+            </div>
+          </div>
         </div>
         <div class="micro-copy"><span class="pulse-dot"></span> KNOW A LITTLE MORE. SAY A LITTLE BETTER.</div>
       </section>
