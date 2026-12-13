@@ -25,7 +25,6 @@
     const index=topics.findIndex(t=>t.id===topic.id)+1;
     $("topicCategory").textContent=topic.category.toUpperCase();
     $("readTime").textContent=topic.evidence ? topic.evidence.toUpperCase() : "2 MIN READ";
-    $("readTime").textContent=topic.evidence ? topic.evidence.toUpperCase() : "2 MIN READ";
     $("topicNumber").textContent=String(index).padStart(2,"0");
     $("topicTitle").textContent=topic.title;
     $("topicHook").textContent=topic.hook;
