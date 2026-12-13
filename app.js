@@ -86,6 +86,17 @@
     $("feedHeading").textContent=activeCategory==="All"?"A thought worth stealing.":activeCategory+" worth knowing.";
   }
   function shuffle(){const next=pickRandom();history.push(current?.id);render(next)}
+  function renderTopicPicker(){
+    const list=$("topicPickerList");
+    list.innerHTML=topics.map((topic,index)=>
+      '<button class="topic-picker-item" type="button" role="option" aria-selected="false" data-topic-id="'+escapeHtml(topic.id)+'"><span>'+String(index+1).padStart(3,"0")+'. '+escapeHtml(topic.title)+'</span><small>'+escapeHtml(topic.category)+'</small></button>'
+    ).join("");
+    $("pickerCount").textContent=topics.length+" topics in the collection";
+  }
+  function closeTopicPicker(){
+    $("topicPicker").hidden=true;
+    $("browseButton").setAttribute("aria-expanded","false");
+  }
   function renderCategories(){
     $("categoryGrid").innerHTML=categories.map((c,i)=>{
       const count=c[0]==="All"?topics.length:topics.filter(t=>t.category===c[0]).length;
@@ -124,7 +135,32 @@
     else shuffle();
     $("discover").scrollIntoView({behavior:"smooth",block:"start"});
   });
-  $("browseButton").addEventListener("click",()=>$("categories").scrollIntoView({behavior:"smooth"}));
+  $("browseButton").addEventListener("click",()=>{
+    const picker=$("topicPicker");
+    const opening=picker.hidden;
+    picker.hidden=!opening;
+    $("browseButton").setAttribute("aria-expanded",String(opening));
+    if(opening) $("topicPickerList").scrollTop=0;
+  });
+  $("closePicker").addEventListener("click",closeTopicPicker);
+  $("topicPickerList").addEventListener("click",event=>{
+    const button=event.target.closest("[data-topic-id]");
+    if(!button)return;
+    const selected=topics.find(topic=>topic.id===button.dataset.topicId);
+    if(selected){
+      activeCategory="All";
+      renderCategories();
+      render(selected);
+      closeTopicPicker();
+      $("discover").scrollIntoView({behavior:"smooth",block:"start"});
+    }
+  });
+  document.addEventListener("click",event=>{
+    if(!$("topicPicker").hidden&&!event.target.closest(".browse-wrap"))closeTopicPicker();
+  });
+  document.addEventListener("keydown",event=>{
+    if(event.key==="Escape"&&!$("topicPicker").hidden){closeTopicPicker();$("browseButton").focus();}
+  });
   $("topicSearch").addEventListener("input",e=>renderSearchResults(e.target.value));
   $("categoryGrid").addEventListener("click",e=>{const button=e.target.closest("[data-category]");if(button)setCategory(button.dataset.category)});
   $("saveButton").addEventListener("click",()=>{
@@ -146,5 +182,5 @@
   });
   $("year").textContent=new Date().getFullYear();
   $("topicCount").textContent="01 / "+String(topics.length).padStart(3,"0");
-  renderCategories();render(current);
+  renderTopicPicker();renderCategories();render(current);
 })();
